@@ -2,6 +2,8 @@
 
 把一份学生成绩 csv，一键变成带格式、图表和结论的 Excel 报告。
 
+[▶ 观看 55 秒演示视频](deepseek.mp4)
+
 ## 效果
 
 | 指标 | 实测数值 |
@@ -66,6 +68,7 @@ csv，第一列是姓名，后面每列一门课：
 grade-report/
 ├── main.py          主程序
 ├── 成绩.csv          示例输入（9 名学生）
+├── deepseek.mp4     55 秒演示视频
 ├── requirements.txt 依赖
 └── README.md
 ```
@@ -78,4 +81,5 @@ grade-report/
 
 ## 如果保存失败
 
-如果 `学期报告.xlsx` 正被 WPS / Excel 打开，程序会自动另存为 `学期报告_新.xlsx` 并提示。这是 Windows 的文件占用限制，不是程序缺陷。
+如果 `学期报告.xlsx` 正被 WPS / Excel 打开，程序会提示并等待你关闭后重试（连续 3 次失败则退出）。
+这是 Windows 不允许覆盖已打开文件的限制，不是程序缺陷。
